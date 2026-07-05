@@ -1,4 +1,4 @@
-# Project 3: SQL Data Analysis 🗄️
+ni# Project 3: SQL Data Analysis 🗄️
 
 ## Overview
 This project uses SQL to extract business insights from the cleaned **Online Store Orders** dataset (1,200 orders, from Project 1), covering filtering, sorting, grouping, and aggregation.
@@ -75,4 +75,4 @@ python sql_analysis.py
 ```
 
 ## Author
-Deepanshu — Data Analytics Intern Project 3
+Md. Faisal Siddiqui — Data Analytics Intern Project 3
